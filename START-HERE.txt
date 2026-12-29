@@ -1,0 +1,46 @@
+Dunn File Renamer | HelloMirou Episode 03
+Let AI name your files.
+
+This is a free, open-source Windows demo. Use copies of fictional or
+non-sensitive documents for your first test. Keep backups.
+
+1. Extract the ZIP
+   Right-click the release ZIP, choose Extract All and open the Dunn
+   folder. Use a short, writable local path outside OneDrive. Do not
+   run files directly from the ZIP or a shared folder.
+
+2. Check Python
+   The launcher needs 64-bit Python 3.12 for Windows x64, including Tk
+   and pip. If needed, find Python 3.12 by the Python Software Foundation
+   in the Windows app catalog. The default python.org installation also
+   works. No other version has been validated for this release.
+
+3. Open Launch Dunn.bat
+   Double-click the Windows batch file. No typing is required. A small
+   terminal window stays open. Minimize it while using Dunn. Close the
+   app from its own window when finished.
+
+   Approve the one-time library download (about 8.3 MB from PyPI).
+   Allow it to finish. It stays inside this extracted folder.
+   If Windows blocks a file, stop. Never turn off protections.
+
+4. Set up local AI
+   Choose Local AI setup on the folder screen if it hasn't opened.
+   Already have Ollama? Open it from Start, then choose Check again.
+   Otherwise, Get Ollama opens https://ollama.com/download/windows
+   after you agree. Run the official installer, open Ollama, return
+   to Dunn and choose Check again.
+   If prompted, approve Download model for Qwen2.5 1.5B.
+
+   Allow about 8 GB of free space when starting from scratch.
+   Ollama is about 2.1 GB and the model about 986 MB. Sizes can change.
+
+5. Choose Test sample
+   Expect a suggested name for a fictional garden budget. Choose Done.
+   For a first rename, put a COPY of one text document in a new folder.
+   Select folder > Analyze folder > edit or check the proposed name >
+   Approve & rename. Verify the folder and count before confirming.
+   To reverse it, open History and choose Undo last batch.
+
+If setup fails, read SUPPORT.md. Never share real documents or History.
+More details are in README.md, PRIVACY.md and RELEASES.md.

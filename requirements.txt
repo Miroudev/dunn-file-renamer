@@ -1,0 +1,5 @@
+customtkinter>=5.2,<6
+Pillow>=12.1,<14
+defusedxml==0.7.1
+psutil>=6,<8
+pypdf>=6,<8

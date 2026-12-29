@@ -1,0 +1,30 @@
+EN|lease|canoe|Canoe lease C81. The paddler agrees to return both oars before sunset.
+FR|devis|toiture|Devis pour la toiture T82. Remplacement des tuiles du chalet communal.
+AR|شهادة|سباحة|شهادة إتمام دورة السباحة S83. اجتاز الطالب الاختبار في المسبح البلدي.
+EN|itinerary|Kyoto|Our spring journey starts by train. The attached itinerary covers Kyoto and nearby temples. K84
+FR|recette|citron|Pour le dessert de dimanche, voici une recette de tarte au citron. L85
+AR|دعوة|حفل|يسر المدرسة إرسال دعوة لحضور حفل التخرج في المسرح يوم السبت. H86
+EN|syllabus|astronomy|Astronomy syllabus A87. Week one covers star maps and the lunar cycle.
+FR|attestation|stage|Attestation de stage P88. Le musée confirme la présence du stagiaire en juin.
+AR|عقد|شقة|عقد إيجار شقة R89. يلتزم المستأجر بدفع الإيجار كل شهر.
+EN|receipt|telescope|Payment received in full for one telescope. Keep this receipt for warranty claims. X90
+FR|inventaire|vélos|Inventaire des vélos V91. Le dépôt contient douze modèles rouges.
+AR|جدول|امتحانات|جدول امتحانات الفصل الثاني E92. تبدأ مادة العلوم صباح الأحد.
+EN|permit|drone|Drone permit U93. Flights are limited to the north meadow.
+FR|programme|théâtre|Programme du théâtre M94. Trois spectacles sont annoncés pour avril.
+AR|قائمة|كتب|أرسل المعلم قائمة الكتب المطلوبة للفصل الجديد. B95
+EN|proposal|compost|We want to reduce kitchen waste. This proposal describes a compost bin for the courtyard. C96
+FR|lettre|démission|Par cette lettre je confirme ma démission du poste de secrétaire de la chorale. D97
+AR|خريطة|حديقة|خريطة الحديقة العامة G98. يوجد مدخل بجانب البحيرة.
+EN|manual|printer|Printer manual F99. Remove the tray before loading new paper.
+FR|bulletin|météo|Bulletin météo N21. La neige est attendue sur les sommets vendredi.
+AR|طلب|منحة|طلب منحة دراسية J22. أرغب في متابعة دراسة الهندسة في الجامعة.
+EN|roster|hockey|Hockey roster Q23. The captain and goalkeepers are listed below.
+FR|contrat|assurance|Contrat d'assurance Z24. Ce document couvre le véhicule de service.
+AR|وصفة|عدس|وصفة شوربة العدس L25. يغسل العدس ثم يضاف البصل.
+EN|certificate|diving|Diving certificate W26. The candidate completed the reef course.
+FR|bilan|festival|Après trois jours de concerts voici le bilan du festival de jazz. Y27
+AR|إعلان|مسابقة|إعلان مسابقة الرسم للأطفال T28. ترسل المشاركات قبل نهاية الشهر.
+EN|log|volcano|Field log O29. Measurements of the volcano revealed new vents.
+FR|plan|évacuation|Plan d'évacuation I30. Suivre la sortie nord vers la cour.
+AR|محضر|لجنة|محضر اجتماع لجنة البيئة A31. ناقش الأعضاء حماية الشاطئ.
